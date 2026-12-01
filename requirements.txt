@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+neo4j
+pyodbc
+httpx
+psycopg[binary]
